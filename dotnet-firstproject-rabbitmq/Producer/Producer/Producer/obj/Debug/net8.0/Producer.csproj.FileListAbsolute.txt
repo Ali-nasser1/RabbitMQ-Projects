@@ -1,0 +1,17 @@
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\bin\Debug\net8.0\Producer.exe
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\bin\Debug\net8.0\Producer.deps.json
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\bin\Debug\net8.0\Producer.runtimeconfig.json
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\bin\Debug\net8.0\Producer.dll
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\bin\Debug\net8.0\Producer.pdb
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\bin\Debug\net8.0\RabbitMQ.Client.dll
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\obj\Debug\net8.0\Producer.csproj.AssemblyReference.cache
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\obj\Debug\net8.0\Producer.GeneratedMSBuildEditorConfig.editorconfig
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\obj\Debug\net8.0\Producer.AssemblyInfoInputs.cache
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\obj\Debug\net8.0\Producer.AssemblyInfo.cs
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\obj\Debug\net8.0\Producer.csproj.CoreCompileInputs.cache
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\obj\Debug\net8.0\Producer.csproj.Up2Date
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\obj\Debug\net8.0\Producer.dll
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\obj\Debug\net8.0\refint\Producer.dll
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\obj\Debug\net8.0\Producer.pdb
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\obj\Debug\net8.0\Producer.genruntimeconfig.cache
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Producer\Producer\Producer\obj\Debug\net8.0\ref\Producer.dll

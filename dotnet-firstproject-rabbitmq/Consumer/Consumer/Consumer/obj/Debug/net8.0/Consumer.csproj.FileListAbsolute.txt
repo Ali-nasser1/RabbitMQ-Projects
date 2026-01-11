@@ -1,0 +1,17 @@
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\bin\Debug\net8.0\Consumer.exe
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\bin\Debug\net8.0\Consumer.deps.json
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\bin\Debug\net8.0\Consumer.runtimeconfig.json
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\bin\Debug\net8.0\Consumer.dll
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\bin\Debug\net8.0\Consumer.pdb
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\bin\Debug\net8.0\RabbitMQ.Client.dll
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\obj\Debug\net8.0\Consumer.csproj.AssemblyReference.cache
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\obj\Debug\net8.0\Consumer.GeneratedMSBuildEditorConfig.editorconfig
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\obj\Debug\net8.0\Consumer.AssemblyInfoInputs.cache
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\obj\Debug\net8.0\Consumer.AssemblyInfo.cs
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\obj\Debug\net8.0\Consumer.csproj.CoreCompileInputs.cache
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\obj\Debug\net8.0\Consumer.csproj.Up2Date
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\obj\Debug\net8.0\Consumer.dll
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\obj\Debug\net8.0\refint\Consumer.dll
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\obj\Debug\net8.0\Consumer.pdb
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\obj\Debug\net8.0\Consumer.genruntimeconfig.cache
+D:\API Projects\RabbitMQ-Projects\dotnet-firstproject-rabbitmq\Consumer\Consumer\Consumer\obj\Debug\net8.0\ref\Consumer.dll
